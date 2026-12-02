@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Mini Cricket 2D — Stadium Edition</title>
+  <link rel="icon" type="image/png" href="assets/images/ball.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <img src="assets/images/bat_icon.png" alt="Mini Cricket" class="brand-icon" />
+        <div class="brand-text">
+          <h1>MINI CRICKET 2D</h1>
+          <span>2-Over Stadium Showdown</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="btnMute" class="icon-btn" type="button" aria-label="Toggle Sound">
+          🔊 Sound On
+        </button>
+        <button id="btnTopPause" class="icon-btn" type="button" aria-label="Pause Game">
+          ⏸ Pause
+        </button>
+      </div>
+    </header>
+
+    <main class="stage-wrapper">
+      <div class="canvas-frame">
+        <canvas id="gameCanvas" width="1100" height="720"></canvas>
+      </div>
+    </main>
+
+    <!-- Touch / On-screen Controls for Mobile & Tablet (also clickable on desktop) -->
+    <section class="touch-controls" aria-label="Game Controls">
+      <button id="btnTouchLeft" class="ctrl-btn ctrl-dir" type="button" aria-label="Move Left">
+        ◀ LEFT
+      </button>
+      <button id="btnTouchAction" class="ctrl-btn ctrl-hit" type="button" aria-label="Hit or Bowl">
+        🏏 HIT / BOWL
+      </button>
+      <button id="btnTouchRight" class="ctrl-btn ctrl-dir" type="button" aria-label="Move Right">
+        RIGHT ▶
+      </button>
+    </section>
+
+    <footer class="controls-hint">
+      <span><strong>← / →</strong> Move Bat or Aim Line</span>
+      <span>•</span>
+      <span><strong>SPACE</strong> Hit Ball / Bowl</span>
+      <span>•</span>
+      <span><strong>ESC</strong> Pause</span>
+    </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

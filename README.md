@@ -1,0 +1,51 @@
+# Mini Cricket 2D — HTML5 Canvas Edition
+
+A complete, responsive HTML5/CSS/JavaScript browser port of **Mini Cricket 2D**, ready for local play and static deployment on **Vercel**.
+
+## Features
+- **HTML5 Canvas 2D Stadium**: Mowed turf stripes, boundary rope, 30-yard dotted circle, center clay pitch with creases, floodlights, animated cheering audience, fielders, and scattering wooden stumps.
+- **Full 2-Innings Match**:
+  - **1st Innings**: Bat against 6 AI bowling styles (`Fast`, `Outswing`, `Inswing`, `Yorker`, `Bouncer`, `Spin`).
+  - **2nd Innings**: Aim your bowling line and defend your target against the AI batsman.
+  - **Scoring & Wickets**: `0, 1, 2, 3, 4, 6` runs, `2 overs` (12 balls) per innings, `3 wickets` (`Clean Bowled`, `LBW`, `Caught`, `Caught Behind`).
+- **Desktop & Mobile Responsive**:
+  - Keyboard controls: `ArrowLeft` / `ArrowRight`, `Space`, `Escape`.
+  - Mobile touch controls: On-screen `LEFT`, `HIT / BOWL`, `RIGHT`, `Pause`, and `Sound` buttons.
+- **Sound Effects**: Preloaded `.wav` audio effects (`bat_hit`, `ball_bounce`, `crowd_cheer`, `wicket`, `victory`, `defeat`, `button_click`) with mute toggle.
+
+## Project Structure
+```text
+MiniCricketWeb/
+├── vercel.json
+├── README.md
+└── public/
+    ├── index.html
+    ├── css/
+    │   └── style.css
+    ├── js/
+    │   ├── main.js
+    │   ├── game.js
+    │   ├── player.js
+    │   ├── ball.js
+    │   ├── bowler.js
+    │   └── sound.js
+    └── assets/
+        ├── images/
+        └── sounds/
+```
+
+## Run Locally
+Serve the `public/` folder with any static HTTP server:
+```powershell
+cd C:\Users\sekar\.gemini\antigravity\scratch\MiniCricketWeb\public
+python -m http.server 4173
+```
+Then open **http://localhost:4173** in your browser.
+
+## Deploy to Vercel
+1. Push `MiniCricketWeb/` to GitHub (or deploy directly via Vercel CLI):
+   ```powershell
+   cd C:\Users\sekar\.gemini\antigravity\scratch\MiniCricketWeb
+   npx vercel --prod
+   ```
+2. `vercel.json` configures `"outputDirectory": "public"` and `"cleanUrls": true`, so Vercel serves `public/index.html` automatically at `/`.

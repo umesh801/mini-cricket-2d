@@ -1,0 +1,233 @@
+:root {
+  --bg-deep: #0b1322;
+  --bg-mid: #13223b;
+  --accent-gold: #ffdc52;
+  --accent-green: #24a462;
+  --accent-blue: #2768c4;
+  --border-glow: rgba(94, 168, 232, 0.45);
+  --text-main: #eef4fb;
+  --text-muted: #9eb7d4;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(circle at top center, #1a3052 0%, var(--bg-deep) 72%);
+  color: var(--text-main);
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  overflow-x: hidden;
+  user-select: none;
+}
+
+.app-shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px 12px;
+  gap: 8px;
+}
+
+.top-bar {
+  width: 100%;
+  max-width: 1120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 14px;
+  background: rgba(14, 24, 42, 0.85);
+  border: 1px solid var(--border-glow);
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.brand-text h1 {
+  font-size: clamp(0.95rem, 2.1vw, 1.25rem);
+  letter-spacing: 0.6px;
+  color: var(--accent-gold);
+  line-height: 1.1;
+}
+
+.brand-text span {
+  font-size: clamp(0.72rem, 1.4vw, 0.82rem);
+  color: var(--text-muted);
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-btn {
+  appearance: none;
+  white-space: nowrap;
+  border: 1px solid rgba(140, 195, 240, 0.45);
+  background: rgba(27, 45, 76, 0.9);
+  color: var(--text-main);
+  padding: 7px 12px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.icon-btn:hover {
+  background: rgba(40, 66, 110, 0.95);
+  border-color: var(--accent-gold);
+  transform: translateY(-1px);
+}
+
+.icon-btn:active {
+  transform: translateY(1px);
+}
+
+.stage-wrapper {
+  flex: 1 1 auto;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+
+.canvas-frame {
+  width: min(100%, 1100px, calc((100dvh - 175px) * 1100 / 720));
+  aspect-ratio: 1100 / 720;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid var(--border-glow);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+  background: #0e182a;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: pointer;
+}
+
+.touch-controls {
+  display: none;
+  width: 100%;
+  max-width: 640px;
+  gap: 10px;
+  justify-content: center;
+  align-items: stretch;
+  touch-action: none;
+}
+
+.ctrl-btn {
+  appearance: none;
+  border: 2px solid rgba(210, 230, 245, 0.45);
+  border-radius: 14px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.96rem;
+  padding: 13px 12px;
+  cursor: pointer;
+  touch-action: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: transform 0.08s ease, filter 0.12s ease;
+}
+
+.ctrl-btn:active,
+.ctrl-btn.active {
+  transform: scale(0.96);
+  filter: brightness(1.16);
+}
+
+.ctrl-dir {
+  flex: 1;
+  background: linear-gradient(180deg, #2970d1 0%, #1d4f99 100%);
+}
+
+.ctrl-hit {
+  flex: 1.35;
+  background: linear-gradient(180deg, #2bbd72 0%, #1d8a51 100%);
+  border-color: rgba(255, 224, 110, 0.75);
+}
+
+.controls-hint {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  padding-bottom: 2px;
+}
+
+.controls-hint strong {
+  color: var(--accent-gold);
+}
+
+/* Show on-screen touch buttons on mobile/tablet or coarse pointers */
+@media (max-width: 900px), (pointer: coarse) {
+  .canvas-frame {
+    width: min(100%, 1100px, calc((100dvh - 220px) * 1100 / 720));
+  }
+
+  .touch-controls {
+    display: flex;
+  }
+
+  .controls-hint {
+    display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .app-shell {
+    padding: 6px 8px 8px;
+    gap: 6px;
+  }
+
+  .top-bar {
+    padding: 6px 10px;
+  }
+
+  .brand-text h1 {
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+
+  .brand-text span {
+    display: none;
+  }
+
+  .icon-btn {
+    padding: 6px 9px;
+    font-size: 0.78rem;
+  }
+
+  .ctrl-btn {
+    padding: 11px 8px;
+    font-size: 0.85rem;
+  }
+}
