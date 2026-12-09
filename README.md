@@ -51,6 +51,11 @@ python -m http.server 4173 --directory public
 ```
 Then open **http://localhost:4173** in your browser.
 
+## Troubleshooting
+- If the game does not load from a file opened with `file://`, start the local HTTP server described above.
+- If sound is silent at first, click or press a key in the game once to allow the browser to enable audio.
+- If the page looks out of date after deployment, refresh the browser and clear the site's cached files if needed.
+
 ## Deploy to Vercel
 1. Push `MiniCricketWeb/` to GitHub (or deploy directly via Vercel CLI):
    ```powershell
