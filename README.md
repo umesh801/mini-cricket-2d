@@ -43,6 +43,9 @@ MiniCricketWeb/
         └── sounds/
 ```
 
+## Browser Support
+The game uses JavaScript ES modules, the Canvas 2D API, pointer events, and `CanvasRenderingContext2D.roundRect()`. Use a recent version of Chrome, Edge, Firefox, or Safari for the best experience.
+
 ## Requirements
 - A modern browser with HTML5 Canvas and ES module support.
 - Python 3 (only if using the local server command below), or another static HTTP server.
