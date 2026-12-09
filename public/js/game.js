@@ -244,6 +244,7 @@ export class Game {
         this.sound.unlock();
         const muted = this.sound.toggleMute();
         btnMute.textContent = muted ? "🔇 Muted" : "🔊 Sound On";
+        btnMute.setAttribute("aria-pressed", String(muted));
       });
     }
 
