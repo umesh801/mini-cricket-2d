@@ -36,7 +36,6 @@ export class SoundManager {
 
   /** Unlock audio playback after a user click/keypress (browser autoplay policy). */
   unlock() {
-    if (this.unlocked) return;
     this.unlocked = true;
     try {
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
