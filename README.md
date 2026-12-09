@@ -37,8 +37,8 @@ MiniCricketWeb/
 ## Run Locally
 Serve the `public/` folder with any static HTTP server:
 ```powershell
-cd C:\Users\sekar\.gemini\antigravity\scratch\MiniCricketWeb\public
-python -m http.server 4173
+cd C:\Users\sekar\mini cricket\mini-cricket-2d
+python -m http.server 4173 --directory public
 ```
 Then open **http://localhost:4173** in your browser.
 
