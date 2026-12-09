@@ -79,6 +79,9 @@ export class Game {
   constructor(canvas) {
     this.canvas = canvas;
     this.ctx = canvas.getContext("2d");
+    if (!this.ctx) {
+      throw new Error("This browser could not create a 2D canvas context.");
+    }
     this.sound = new SoundManager();
 
     this.images = this._loadImages();
