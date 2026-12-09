@@ -48,6 +48,9 @@ MiniCricketWeb/
 - Python 3 (only if using the local server command below), or another static HTTP server.
 - No package installation or build step is required for the game itself.
 
+## Match Format
+Each match has two innings of two overs each. Bat first against the computer, then bowl to defend the target. The innings and result screens guide you through the match; use the on-screen buttons or keyboard controls to continue.
+
 ## Code Overview
 - `main.js` starts the game after the page has loaded.
 - `game.js` manages match states, input, the stadium scene, and scoring flow.
