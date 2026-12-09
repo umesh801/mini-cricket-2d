@@ -385,3 +385,18 @@ button:focus-visible {
     padding-inline: 5px;
   }
 }
+
+
+@media (forced-colors: active) {
+  .top-bar,
+  .canvas-frame,
+  .icon-btn,
+  .ctrl-btn {
+    border: 1px solid ButtonText;
+  }
+
+  .skip-link:focus,
+  button:focus-visible {
+    outline: 2px solid Highlight;
+  }
+}
