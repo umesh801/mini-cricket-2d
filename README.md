@@ -68,6 +68,12 @@ Then open **http://localhost:4173** in your browser.
 - If sound is silent at first, click or press a key in the game once to allow the browser to enable audio.
 - If the page looks out of date after deployment, refresh the browser and clear the site's cached files if needed.
 
+## Accessibility
+- The page includes a keyboard skip link and a text fallback for the game canvas.
+- Mobile browsers can zoom the page, and controls have visible keyboard focus styles.
+- Reduced-motion preferences and high-contrast display modes are respected.
+- The match pauses automatically when the browser tab is hidden during play.
+
 ## Deploy to Vercel
 1. Push `MiniCricketWeb/` to GitHub (or deploy directly via Vercel CLI):
    ```powershell
