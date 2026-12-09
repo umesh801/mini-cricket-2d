@@ -354,3 +354,11 @@ button:focus-visible {
   outline: 3px solid var(--accent-gold);
   outline-offset: 3px;
 }
+
+
+@media (hover: hover) and (pointer: fine) {
+  .ctrl-btn:hover {
+    filter: brightness(1.12);
+    border-color: var(--accent-gold);
+  }
+}
