@@ -78,7 +78,7 @@ Then open **http://localhost:4173** in your browser.
 - The match pauses automatically when the browser tab is hidden during play.
 
 ## Deploy to Vercel
-1. Push `MiniCricketWeb/` to GitHub (or deploy directly via Vercel CLI):
+1. Push this repository to GitHub. The included `vercel.json` publishes the `public/` directory, so deploy from the repository root or import the repository in the Vercel dashboard:
    ```powershell
    cd C:\Users\sekar\.gemini\antigravity\scratch\MiniCricketWeb
    npx vercel --prod
