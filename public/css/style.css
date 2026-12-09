@@ -231,3 +231,78 @@ body {
     font-size: 0.85rem;
   }
 }
+/* Mobile and tablet improvements */
+.icon-btn,
+.ctrl-btn {
+  min-height: 44px;
+}
+
+.ctrl-btn {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Better spacing on small screens */
+@media (max-width: 520px) {
+  .top-actions {
+    gap: 6px;
+  }
+
+  .brand {
+    gap: 7px;
+  }
+
+  .brand-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .touch-controls {
+    gap: 8px;
+  }
+
+  .ctrl-btn {
+    min-width: 0;
+    min-height: 46px;
+  }
+}
+
+/* Landscape mobile gaming */
+@media (max-width: 900px) and (orientation: landscape) and (max-height: 600px) {
+  .app-shell {
+    min-height: 100svh;
+    padding: 4px 8px;
+    gap: 4px;
+    justify-content: flex-start;
+  }
+
+  .top-bar {
+    min-height: 40px;
+    padding: 4px 10px;
+  }
+
+  .brand-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .stage-wrapper {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .canvas-frame {
+    width: min(100%, calc((100dvh - 105px) * 1100 / 720));
+    max-height: calc(100dvh - 105px);
+  }
+
+  .touch-controls {
+    gap: 8px;
+  }
+
+  .ctrl-btn {
+    min-height: 40px;
+    padding: 6px 10px;
+  }
+}
