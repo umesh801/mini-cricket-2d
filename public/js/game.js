@@ -214,6 +214,15 @@ export class Game {
       this.touchRight = false;
     });
 
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        this.keysDown.clear();
+        this.touchLeft = false;
+        this.touchRight = false;
+        if (this.state === "PLAYING") this.state = "PAUSED";
+      }
+    });
+
     this.canvas.addEventListener("pointermove", (e) => {
       this.pointerPos = this._toCanvasCoords(e.clientX, e.clientY);
     });
