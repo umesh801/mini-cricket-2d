@@ -43,6 +43,11 @@ MiniCricketWeb/
         └── sounds/
 ```
 
+## Requirements
+- A modern browser with HTML5 Canvas and ES module support.
+- Python 3 (only if using the local server command below), or another static HTTP server.
+- No package installation or build step is required for the game itself.
+
 ## Run Locally
 Serve the `public/` folder with any static HTTP server:
 ```powershell
