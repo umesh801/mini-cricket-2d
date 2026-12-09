@@ -13,6 +13,15 @@ A complete, responsive HTML5/CSS/JavaScript browser port of **Mini Cricket 2D**,
   - Mobile touch controls: On-screen `LEFT`, `HIT / BOWL`, `RIGHT`, `Pause`, and `Sound` buttons.
 - **Sound Effects**: Preloaded `.wav` audio effects (`bat_hit`, `ball_bounce`, `crowd_cheer`, `wicket`, `victory`, `defeat`, `button_click`) with mute toggle.
 
+## Controls
+
+| Action | Desktop | Mobile / Tablet |
+| --- | --- | --- |
+| Move or aim | `ArrowLeft` / `ArrowRight` | LEFT / RIGHT buttons |
+| Hit or bowl | `Space` | HIT / BOWL button |
+| Pause or resume | `Escape` or Pause button | Pause button |
+| Sound | Sound button | Sound button |
+
 ## Project Structure
 ```text
 MiniCricketWeb/
