@@ -179,6 +179,7 @@ body {
   justify-content: center;
   gap: 10px;
   font-size: 0.82rem;
+  line-height: 1.6;
   color: var(--text-muted);
   padding-bottom: 2px;
 }
