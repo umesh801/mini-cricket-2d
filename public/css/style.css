@@ -346,3 +346,11 @@ body {
   outline: 3px solid #ffffff;
   outline-offset: 2px;
 }
+
+
+/* Strong focus treatment for keyboard navigation. */
+.skip-link:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent-gold);
+  outline-offset: 3px;
+}
