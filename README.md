@@ -48,6 +48,13 @@ MiniCricketWeb/
 - Python 3 (only if using the local server command below), or another static HTTP server.
 - No package installation or build step is required for the game itself.
 
+## Code Overview
+- `main.js` starts the game after the page has loaded.
+- `game.js` manages match states, input, the stadium scene, and scoring flow.
+- `player.js`, `bowler.js`, and `ball.js` contain the player, bowling, and ball behaviour.
+- `sound.js` loads and plays the game's sound effects.
+- `css/style.css` contains the responsive page and control styling.
+
 ## Run Locally
 Serve the `public/` folder with any static HTTP server:
 ```powershell
