@@ -362,3 +362,26 @@ button:focus-visible {
     border-color: var(--accent-gold);
   }
 }
+
+
+@media (max-width: 360px) {
+  .top-bar {
+    gap: 6px;
+    padding-inline: 7px;
+  }
+
+  .brand-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .icon-btn {
+    padding-inline: 7px;
+    font-size: 0.72rem;
+  }
+
+  .ctrl-btn {
+    font-size: 0.76rem;
+    padding-inline: 5px;
+  }
+}
